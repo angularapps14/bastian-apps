@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Cómo eliminar una cuenta de Ranking de Desafío del Mensaje.">
+    <title>Eliminar cuenta — Desafío del Mensaje | Angular Apps</title>
+    <link rel="canonical" href="https://angularapps14.github.io/bastian-apps/eliminar-cuenta-desafio-del-mensaje.html">
+    <link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html" aria-label="Angular Apps, inicio"><span class="brand-mark">A</span><span>Angular <em>Apps</em></span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú">☰</button>
+        <nav id="main-nav" class="main-nav" aria-label="Navegación principal"><a href="index.html">Inicio</a><a href="index.html#aplicaciones">Aplicaciones</a><a href="contacto.html">Contacto</a></nav>
+      </div>
+    </header>
+    <main>
+      <section class="legal-hero container">
+        <p class="eyebrow">Angular Apps</p>
+        <h1>Eliminar cuenta de<br><span>Desafío del Mensaje</span></h1>
+      </section>
+      <article class="legal-content container">
+        <p>Desafío del Mensaje funciona sin cuenta. La cuenta de Google es opcional y se usa únicamente para participar en el Ranking.</p>
+        <h2>Cómo eliminar la cuenta desde la aplicación</h2>
+        <ol><li>Abre <strong>Ranking</strong>.</li><li>En <strong>Mi perfil</strong>, pulsa <strong>Eliminar cuenta</strong>.</li><li>Lee la confirmación y pulsa <strong>Eliminar cuenta</strong> nuevamente.</li></ol>
+        <p>Podría solicitarse que confirmes otra vez tu cuenta de Google si Firebase requiere una autenticación reciente. La acción elimina la cuenta y no se puede deshacer.</p>
+        <h2>Datos que se eliminan</h2>
+        <ul>
+          <li>La cuenta de Firebase Authentication asociada al inicio de sesión con Google en Desafío del Mensaje.</li>
+          <li>El perfil público <code>rankingProfiles/{uid}</code> de Cloud Firestore.</li>
+          <li>El alias público y las estadísticas públicas del Ranking: preguntas avanzadas, preguntas dominadas, total de preguntas, porcentaje, fechas y versión de la aplicación.</li>
+          <li>La autorización local de Google Sign-In para la aplicación, mediante desconexión de Google Sign-In.</li>
+        </ul>
+        <h2>Datos que permanecen en el dispositivo</h2>
+        <p>La eliminación de cuenta no borra el progreso del juego almacenado localmente en el dispositivo: respuestas, dominio, repaso, pistas, vidas, introducciones, Desafío diario, racha, monedas, misiones semanales, power-ups ni preferencias de recordatorios. Estos datos no forman parte del perfil público de Ranking.</p>
+        <h2>Solicitud de ayuda</h2>
+        <p>Si no puedes eliminar la cuenta desde la aplicación, escribe a <a href="mailto:angular.apps14@gmail.com">angular.apps14@gmail.com</a> con el asunto “Eliminar cuenta — Desafío del Mensaje”. No envíes contraseñas, tokens ni información sensible. Para localizar la cuenta, podremos solicitarte que inicies sesión en la aplicación y confirmes el alias público.</p>
+        <h2>Retención legítima</h2>
+        <p>No se conserva un perfil de Ranking después de una eliminación completada. La información que Google o Firebase deban conservar por obligaciones legales, de seguridad, prevención de fraude o sus propias políticas se rige por las condiciones y plazos de esos proveedores.</p>
+      </article>
+    </main>
+    <footer class="site-footer"><div class="container footer-wrap"><a class="brand" href="index.html"><span class="brand-mark">A</span><span>Angular <em>Apps</em></span></a><p>Aplicaciones con propósito.</p><div><a href="index.html">Inicio</a><a href="contacto.html">Contacto</a><small>© 2026 Angular Apps</small></div></div></footer>
+    <script src="script.js"></script>
+  </body>
+</html>
